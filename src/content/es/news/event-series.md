@@ -31,13 +31,13 @@ En conversación con [Petra Molnar](https://www.petramolnar.com/about), director
 
 La sesión fue gratuita y abierta a personas investigadoras, organizaciones comunitarias y cualquier persona interesada en la intersección entre migración y tecnología.
 
-![Cartel del evento «Nothing About Us Without Us» (Nada sobre nosotros sin nosotros), aprendizajes con el Migration and Technology Monitor, martes 24 de noviembre de 2026, de 12:00 a 1:00 p. m. EST, seminario web en línea, con fotos de las personas ponentes Aqila Abdelkarim Ali, Grace Gichanga y Wael Qarssifi, y de Petra Molnar del Refugee Law Lab.](/assets/img/2026-11-24-mtm-webinar-flyer.jpg)
-
 ### Grabación
 
 La grabación de esta sesión está disponible en YouTube: [«Nothing About Us Without Us» — grabación en YouTube](https://www.youtube.com/watch?v=GJZ9R0wT_eY) (en inglés)
 
 <p class="callout" role="note"><strong>Nota:</strong> debido a algunos problemas de conexión durante la sesión en directo, la grabación incluye subtítulos. Active los subtítulos (CC) en el reproductor de YouTube.</p>
+
+![Cartel del evento «Nothing About Us Without Us» (Nada sobre nosotros sin nosotros), aprendizajes con el Migration and Technology Monitor, martes 24 de noviembre de 2026, de 12:00 a 1:00 p. m. EST, seminario web en línea, con fotos de las personas ponentes Aqila Abdelkarim Ali, Grace Gichanga y Wael Qarssifi, y de Petra Molnar del Refugee Law Lab.](/assets/img/2026-11-24-mtm-webinar-flyer.jpg)
 
 ### Recursos
 
