@@ -67,6 +67,7 @@ ui:
   address: Dirección
   in_this_section: En esta sección
   back_to: Volver a
+  breadcrumb: Ruta de navegación
   last_updated: Última actualización
   page_not_found: Página no encontrada
   page_not_found_text: Lo sentimos, no encontramos esa página. Es posible que se haya trasladado o que la dirección esté mal escrita.

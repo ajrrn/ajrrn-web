@@ -69,6 +69,7 @@ GitHub repo ──push──▶ Cloudflare Workers Builds
 | `ajrrn.org/fr/x` | 301 → `https://fr.ajrrn.org/x` |
 | `www.ajrrn.org/x` | 301 → `https://ajrrn.org/x` |
 | `ajrrn.org/events/` (moved path) | 301 → `https://ajrrn.org/news/` — see `movedPaths` in `router.js` |
+| `ajrrn.org/events/2026-11-24-mtm-webinar/` | 301 → `https://ajrrn.org/news/event-series/#webinar-01` |
 | `*.workers.dev/` | 302 → `/en/` |
 | `*.workers.dev/fr/x` | asset `/fr/x` |
 | any host `/assets/…` | asset as-is (served without invoking the Worker) |

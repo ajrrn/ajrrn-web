@@ -31,6 +31,9 @@ export const DEFAULT_CONFIG = {
   // language. Keys and values are exact paths with trailing slash.
   movedPaths: {
     "/events/": "/news/", // events list merged into the News & events page (2026-08)
+    // Webinar content moved to the AJRRN Event Series page (2026-12); the
+    // event file has `moved_to:` so it is no longer built.
+    "/events/2026-11-24-mtm-webinar/": "/news/event-series/#webinar-01",
   },
 };
 
@@ -42,6 +45,13 @@ export function languageForHost(hostname, config = DEFAULT_CONFIG) {
     if (host === `${lang}.${config.domain}`) return lang;
   }
   return null;
+}
+
+/** Append a query string to a path that may end in a #fragment. */
+function withSearch(path, search) {
+  if (!search) return path;
+  const i = path.indexOf("#");
+  return i < 0 ? path + search : path.slice(0, i) + search + path.slice(i);
 }
 
 /** New path for a language-relative path that has moved, or null. */
@@ -92,17 +102,17 @@ export function resolve(url, config = DEFAULT_CONFIG) {
     if (prefixed) {
       const targetHost = prefixed.lang === config.defaultLanguage ? config.domain : `${prefixed.lang}.${config.domain}`;
       const rest = movedTo(prefixed.rest, config) || prefixed.rest;
-      return { type: "redirect", status: 301, location: `https://${targetHost}${rest}${search}` };
+      return { type: "redirect", status: 301, location: `https://${targetHost}${withSearch(rest, search)}` };
     }
     const moved = movedTo(pathname, config);
-    if (moved) return { type: "redirect", status: 301, location: `https://${hostname}${moved}${search}` };
+    if (moved) return { type: "redirect", status: 301, location: `https://${hostname}${withSearch(moved, search)}` };
     return { type: "asset", path: `/${hostLang}${pathname}`, lang: hostLang };
   }
 
   // Preview / local: language lives in the path.
   if (prefixed) {
     const moved = movedTo(prefixed.rest, config);
-    if (moved) return { type: "redirect", status: 301, location: `/${prefixed.lang}${moved}${search}` };
+    if (moved) return { type: "redirect", status: 301, location: `/${prefixed.lang}${withSearch(moved, search)}` };
     return { type: "asset", path: pathname, lang: prefixed.lang };
   }
   if (pathname === "/" || pathname === "") {
@@ -110,7 +120,7 @@ export function resolve(url, config = DEFAULT_CONFIG) {
   }
   // Unprefixed path on a preview host: try the default language.
   const moved = movedTo(pathname, config);
-  if (moved) return { type: "redirect", status: 301, location: `/${config.defaultLanguage}${moved}${search}` };
+  if (moved) return { type: "redirect", status: 301, location: `/${config.defaultLanguage}${withSearch(moved, search)}` };
   return { type: "asset", path: `/${config.defaultLanguage}${pathname}`, lang: config.defaultLanguage };
 }
 

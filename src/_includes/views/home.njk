@@ -44,7 +44,7 @@
       {%- for item in events %}
       <li class="item-row">
         <time datetime="{{ item.date | isoDate }}" class="item-date">{{ item.date | localeDate(lang) }}{% if item.data.time %} · {{ item.data.time }}{% endif %}</time>
-        <a class="item-title" href="{{ item.url | href(lang) }}">{{ item.data.title }}</a>
+        <a class="item-title" href="{{ (("/" + lang + item.data.moved_to) if item.data.moved_to else item.url) | href(lang) }}">{{ item.data.title }}</a>
         {%- if item.data.location %}<p class="item-summary">{{ item.data.location }}</p>{% endif %}
       </li>
       {%- endfor %}

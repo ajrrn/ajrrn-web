@@ -67,6 +67,7 @@ ui:
   address: Adresse
   in_this_section: Dans cette section
   back_to: Retour à
+  breadcrumb: Fil d’Ariane
   last_updated: Dernière mise à jour
   page_not_found: Page introuvable
   page_not_found_text: Désolé, nous n'avons pas trouvé cette page. Elle a peut-être été déplacée, ou l'adresse contient peut-être une erreur.

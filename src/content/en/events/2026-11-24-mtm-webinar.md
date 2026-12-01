@@ -2,28 +2,12 @@
 title: "“Nothing About Us Without Us”: Learnings with the Migration and Technology Monitor"
 date: 2026-11-24
 time: "12:00–1:00 p.m. (Toronto, EST) / 18:00–19:00 (Amsterdam)"
-location: Online (Zoom)
+location: Held online
 online: true
 link: ""
-summary: "AJRRN Event Series, Webinar 01: three Migration and Technology Monitor fellows in conversation with Petra Molnar."
+# The webinar's content now lives on the AJRRN Event Series page. This file only
+# feeds the Past events list; with `moved_to` it has no page of its own, and
+# worker/router.js (movedPaths) redirects the old /events/2026-11-24-mtm-webinar/ URL.
+moved_to: /news/event-series/#webinar-01
+summary: "AJRRN Event Series, Webinar 01: three Migration and Technology Monitor fellows in conversation with Petra Molnar. The recording and resources are now available."
 ---
-**AJRRN Event Series — Webinar 01**
-
-**When:** Tuesday, November 24, 2026, 12:00–1:00 p.m. EST (Toronto) / 18:00–19:00 (Amsterdam).
-**Where:** Online, via [Zoom](https://yorku.zoom.us/j/95408573075?pwd=0IdIgNqjc1kn86hIMUG2OsIdtDusw0.1).
-
-What does it mean for people with lived experience of migration to drive the conversation on technology at the border? Join us for the AJRRN's first event series webinar with our partner, the [Migration and Technology Monitor](https://www.migrationtechmonitor.com/) (MTM), a global community of experts-on-the-move critiquing and developing the technologies used to manage migration.
-
-## Speakers
-
-- **Aqila Abdelkarim Ali**, MTM 2025 Fellow — a medical and mental health professional based in Somaliland, with a vision to enhance and simplify access to mental health services across East Africa.
-- **Grace Gichanga**, MTM 2024 Fellow — a lawyer and the founder of Wasafiri Foundation, a legal and psychosocial support hub for refugees, migrants and asylum seekers living in South Africa.
-- **Wael Qarssifi**, MTM 2023 Fellow — a journalist from Syria who has crossed many borders and is now living in Germany, investigating and exploring the human impacts of border surveillance.
-
-In conversation with [Petra Molnar](https://www.petramolnar.com/about), Associate Director, Refugee Law Lab.
-
-This session is free and open to researchers, community organizations, and anyone interested in the intersection of migration and technology.
-
-[Join the webinar on Zoom](https://yorku.zoom.us/j/95408573075?pwd=0IdIgNqjc1kn86hIMUG2OsIdtDusw0.1)
-
-![Event flyer: “Nothing About Us Without Us”, Learnings with the Migration and Technology Monitor, Tuesday, November 24, 2026, 12:00 to 1:00 pm EST, online webinar, with photos of the speakers Aqila Abdelkarim Ali, Grace Gichanga and Wael Qarssifi, and Petra Molnar of the Refugee Law Lab.](/assets/img/2026-11-24-mtm-webinar-flyer.jpg)

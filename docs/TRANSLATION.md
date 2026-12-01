@@ -78,6 +78,9 @@ Rules for anyone (human or AI) translating:
 | open access / open source | libre accès / (outils) libres | acceso abierto / código abierto | الوصول المفتوح / مفتوحة المصدر |
 | SSHRC | CRSH (Conseil de recherches en sciences humaines du Canada) | SSHRC (Consejo de Investigación en Ciencias Sociales y Humanidades de Canadá) | SSHRC (مجلس أبحاث العلوم الاجتماعية والإنسانية في كندا) |
 | AJRRN Event Series — Webinar 01 | Série d’événements de l’AJRRN — Webinaire 01 | Serie de eventos de la AJRRN — Seminario web 01 | سلسلة فعاليات AJRRN — الندوة الإلكترونية 01 |
+| AJRRN Event Series (page / menu) | Série d’événements de l’AJRRN | Serie de eventos de la AJRRN | سلسلة فعاليات AJRRN |
+| Past event | Événement passé | Evento pasado | فعالية سابقة |
+| Recording / Resources | Enregistrement / Ressources | Grabación / Recursos | التسجيل / الموارد |
 | Migration and Technology Monitor (MTM); MTM Fellow | Migration and Technology Monitor (MTM) (name kept); boursière / boursier du MTM | Migration and Technology Monitor (MTM) (name kept); fellow del MTM | مرصد الهجرة والتكنولوجيا (Migration and Technology Monitor ‏– MTM)؛ زميل/زميلة MTM |
 | experts-on-the-move | experts en déplacement | personas expertas en movimiento | الخبراء المتنقلون |
 | Menu: About / Projects / Publications / News & events / Opportunities / Contact | À propos / Projets / Publications / Actualités et événements / Occasions / Contact | Sobre la red / Proyectos / Publicaciones / Noticias y eventos / Oportunidades / Contacto | عن الشبكة / المشاريع / المنشورات / الأخبار والفعاليات / الفرص / اتصل بنا |

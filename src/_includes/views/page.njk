@@ -2,6 +2,15 @@
 <div class="container page-layout">
   {% include "partials/sectionnav.njk" %}
   <article class="prose">
+    {%- if parent %}
+    {#- `parent:` (a language-root-relative URL such as /news/) adds a breadcrumb. -#}
+    {%- set parentPage = collections.translations[parent][lang] %}
+    <nav class="breadcrumb" aria-label="{{ s.ui.breadcrumb }}">
+      <a href="{{ ("/" + lang + parent) | href(lang) }}">{{ parentPage.title if parentPage else parent }}</a>
+      <span class="breadcrumb-sep" aria-hidden="true"></span>
+      <span aria-current="page">{{ title }}</span>
+    </nav>
+    {%- endif %}
     <h1>{{ title }}</h1>
     {{ content | safe }}
     {%- if section == "contact" %}

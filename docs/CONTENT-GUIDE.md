@@ -88,6 +88,17 @@ summary: …
 Events are split into *upcoming* and *past* automatically on the News &
 events page (an event stays "upcoming" until the end of its `end` date, or its
 `date` if there is no `end`). Upcoming events also appear on the home page.
+The split happens when the site is built, so an event moves to *Past events*
+at the next deploy after it ends.
+
+**AJRRN Event Series.** Webinars in the monthly series are written up on one
+page, `news/event-series.md` (`/news/event-series/`), one `<h2 id="webinar-NN">`
+section per webinar, with the recording and resources once the webinar has
+taken place. When a webinar's content moves there, keep its `events/` file for
+the listing but empty its body and add
+`moved_to: /news/event-series/#webinar-NN`: the event then gets no page of its
+own and list rows link to the series page. Add the old `/events/…/` path to
+`movedPaths` in `worker/router.js` so existing links redirect.
 
 ### Publications — `publications/YYYY-slug.md`
 
@@ -231,6 +242,10 @@ Change wording here, not in the templates.
 1. Create `src/content/en/<slug>/index.md` with `title` and body.
 2. Create the same file in `fr/`, `es/`, `ar/` (see TRANSLATION.md).
 3. Add it to `navigation.md` in each language if it should appear in a menu.
+
+A page inside an item section's folder (like `news/event-series.md`) needs
+`kind: page` so it is not treated as a news item, and can set `parent: /news/`
+to show a breadcrumb back to the section page.
 
 ## Adding a new language
 
