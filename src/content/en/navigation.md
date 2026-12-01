@@ -26,6 +26,11 @@ main:
         url: /publications/
   - label: News & events
     url: /news/
+    children:
+      - label: News & events
+        url: /news/
+      - label: AJRRN Event Series
+        url: /news/event-series/
   - label: Opportunities
     url: /opportunities/
 

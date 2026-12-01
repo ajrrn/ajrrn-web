@@ -67,6 +67,7 @@ ui:
   address: العنوان
   in_this_section: في هذا القسم
   back_to: العودة إلى
+  breadcrumb: مسار التنقل
   last_updated: آخر تحديث
   page_not_found: الصفحة غير موجودة
   page_not_found_text: عذرًا، لم نتمكن من العثور على هذه الصفحة. ربما نُقلت إلى مكان آخر، أو ربما كُتب العنوان بشكل خاطئ.

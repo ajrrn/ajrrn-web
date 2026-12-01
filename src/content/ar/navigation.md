@@ -26,6 +26,11 @@ main:
         url: /publications/
   - label: الأخبار والفعاليات
     url: /news/
+    children:
+      - label: الأخبار والفعاليات
+        url: /news/
+      - label: سلسلة فعاليات AJRRN
+        url: /news/event-series/
   - label: الفرص
     url: /opportunities/
 

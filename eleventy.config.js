@@ -93,6 +93,10 @@ export default function (eleventyConfig) {
       // Eleventy pre-populates permalink with "" when nothing was set.
       if (data.permalink !== undefined && data.permalink !== "") return data.permalink;
       if (/^\/[a-z]{2}\/(site|navigation)$/.test(data.page.filePathStem)) return false;
+      // An item whose content now lives elsewhere (`moved_to:`) gets no page of
+      // its own; it stays in its collection and list rows link to `moved_to`.
+      // Add the old path to `movedPaths` in worker/router.js so it redirects.
+      if (data.moved_to) return false;
       return undefined; // Eleventy default: /<stem>/index.html
     },
     eleventyExcludeFromCollections: (data) =>
@@ -123,7 +127,10 @@ export default function (eleventyConfig) {
         .getAll()
         .filter((item) => {
           const p = parseStem(item.filePathStem);
-          return p.lang && p.section === section && !p.isIndex && !item.data.draft;
+          // A file in a section folder with an explicit `kind:` (e.g. `kind: page`,
+          // like news/event-series.md) is a standalone page, not an item.
+          const kindOk = !item.data.kind || item.data.kind === `item-${section}`;
+          return p.lang && p.section === section && !p.isIndex && !item.data.draft && kindOk;
         })
         .sort((a, b) => {
           // Explicit `order` wins; otherwise newest first by date.

@@ -67,6 +67,7 @@ ui:
   address: Address
   in_this_section: In this section
   back_to: Back to
+  breadcrumb: Breadcrumb
   last_updated: Last updated
   page_not_found: Page not found
   page_not_found_text: Sorry, we could not find that page. It may have moved, or the address may be mistyped.

@@ -41,7 +41,12 @@ test("moved paths redirect to their new location (events list -> news & events)"
   assert.deepEqual(resolve(u("https://ajrrn.org/es/events/?a=1")), { type: "redirect", status: 301, location: "https://es.ajrrn.org/news/?a=1" });
   assert.deepEqual(resolve(u("http://localhost:8787/ar/events/")), { type: "redirect", status: 301, location: "/ar/news/" });
   assert.deepEqual(resolve(u("http://localhost:8787/events/")), { type: "redirect", status: 301, location: "/en/news/" });
-  // Event pages themselves have not moved.
+  // A moved event page redirects to its anchor on the series page; the query goes before the fragment.
+  assert.deepEqual(resolve(u("https://ajrrn.org/events/2026-11-24-mtm-webinar/")), { type: "redirect", status: 301, location: "https://ajrrn.org/news/event-series/#webinar-01" });
+  assert.deepEqual(resolve(u("https://ar.ajrrn.org/events/2026-11-24-mtm-webinar")), { type: "redirect", status: 301, location: "https://ar.ajrrn.org/news/event-series/#webinar-01" });
+  assert.deepEqual(resolve(u("https://ajrrn.org/fr/events/2026-11-24-mtm-webinar/?a=1")), { type: "redirect", status: 301, location: "https://fr.ajrrn.org/news/event-series/?a=1#webinar-01" });
+  assert.deepEqual(resolve(u("http://localhost:8787/es/events/2026-11-24-mtm-webinar/")), { type: "redirect", status: 301, location: "/es/news/event-series/#webinar-01" });
+  // Other event pages have not moved.
   assert.deepEqual(resolve(u("https://ajrrn.org/events/2026-09-22-network-launch/")), { type: "asset", path: "/en/events/2026-09-22-network-launch/", lang: "en" });
 });
 
