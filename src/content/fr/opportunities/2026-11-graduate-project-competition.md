@@ -1,16 +1,14 @@
 ---
-title: "Appel de candidatures : contrats de recherche de 10 000 $ aux cycles supérieurs"
+title: "Appel de candidatures (clos) : contrats de recherche de 10 000 $ aux cycles supérieurs"
 date: 2026-11-04
 deadline: 2026-12-01
 category: work
 location: Partout — au Canada ou à l’étranger
-link: https://cryptpad.fr/form/#/2/form/view/vSOcwx2LFfbz5siUqCrycIXMLh4CKXZgJL8GAY1VDtM/embed/
-link_label: Postuler en ligne
-summary: "Quatre bourses de 10 000 $ CA pour des recherches menées par des étudiantes et étudiants des cycles supérieurs sur la technologie, les frontières et les droits des personnes réfugiées. Date limite : 1er décembre 2026, 23 h 59, heure de Toronto."
+summary: "Quatre bourses de 10 000 $ CA pour des recherches menées par des étudiantes et étudiants des cycles supérieurs sur la technologie, les frontières et les droits des personnes réfugiées. Les candidatures ont pris fin le 1er décembre 2026."
 ---
 Le Réseau de recherche sur la justice algorithmique pour les personnes réfugiées (AJRRN) finance quatre projets de recherche menés par des étudiantes et étudiants des cycles supérieurs, un dans chacun des domaines ci‑dessous. Chaque personne retenue reçoit 10 000 $ CA pour réaliser le projet et en publier les résultats sous forme d’article dans une revue en libre accès.
 
-**Date limite de candidature : 1er décembre 2026, 23 h 59, heure de Toronto.**
+**Cet appel est maintenant clos.** Les candidatures ont pris fin le 1er décembre 2026, à 23 h 59, heure de Toronto. Merci à toutes les personnes qui ont postulé.
 
 ## Les quatre projets
 
@@ -51,17 +49,6 @@ Chaque personne candidate trouve elle‑même sa directrice ou son directeur aca
 - **Financement :** 10 000 $ CA par projet, versés en trois tranches égales : à la signature du contrat; lorsque votre directrice ou directeur confirme qu’un document de travail est prêt à être diffusé; et lorsque l’article est accepté par une revue en libre accès figurant sur la liste convenue dans votre contrat.
 - **Qualité d’auteur :** vous êtes l’autrice ou l’auteur principal. Votre directrice ou directeur peut être coauteur, sans y être tenu.
 - **Licence libre :** l’article, ainsi que toute donnée ou tout code, doivent être publiés sous une licence libre.
-
-## Comment postuler
-
-[Postuler en ligne](https://cryptpad.fr/form/#/2/form/view/vSOcwx2LFfbz5siUqCrycIXMLh4CKXZgJL8GAY1VDtM/embed/). Tout est saisi directement dans le formulaire, sans téléversement de fichiers. Veuillez noter qu’en raison du fonctionnement de CryptPad, vous ne recevrez pas de courriel confirmant la réception de votre candidature. On vous demandera :
-
-- **Proposition de projet** (l’équivalent d’une page) présentant vos questions de recherche et leur portée; vos méthodes et les raisons pour lesquelles elles conviennent à la question; la manière dont vous atteindriez les objectifs d’un document de travail à 6 mois et d’une publication à 12 mois, en indiquant une ou deux revues en libre accès auxquelles vous pourriez soumettre l’article; et, brièvement, en quoi votre parcours vous prépare à ce travail.
-- **Bibliographie initiale** (l’équivalent d’une page).
-- **CV** (l’équivalent de 2 pages au maximum) présentant votre formation, vos recherches pertinentes, vos publications et votre expérience.
-- **Confirmation de la directrice ou du directeur :** collez le courriel de votre directrice ou directeur confirmant son appui à votre candidature. Aucune lettre de recommandation n’est requise.
-
-Le formulaire demande aussi le nom, l’adresse courriel, l’établissement et la biographie institutionnelle en ligne de votre directrice ou directeur. Des questions facultatives vous permettent de faire part de facteurs d’équité, de diversité et d’inclusion que vous souhaitez voir pris en compte, y compris une expérience vécue de la migration.
 
 ## Confidentialité
 

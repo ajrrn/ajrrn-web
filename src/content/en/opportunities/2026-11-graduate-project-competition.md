@@ -1,16 +1,14 @@
 ---
-title: "Call for applications: $10K Graduate Research Contracts"
+title: "Call for applications (closed): $10K Graduate Research Contracts"
 date: 2026-11-04
 deadline: 2026-12-01
 category: work
 location: Anywhere — in Canada or abroad
-link: https://cryptpad.fr/form/#/2/form/view/vSOcwx2LFfbz5siUqCrycIXMLh4CKXZgJL8GAY1VDtM/embed/
-link_label: Apply online
-summary: Four awards of $10,000 CAD for graduate-led research on technology, borders and refugee rights. Applications close December 1, 2026, 11:59 pm Toronto time.
+summary: Four awards of $10,000 CAD for graduate-led research on technology, borders and refugee rights. Applications closed on December 1, 2026.
 ---
 The Algorithmic Justice for Refugees Research Network (AJRRN) is funding four graduate-led research projects, one in each of the areas below. Each successful applicant receives $10,000 CAD to carry out the project and publish the results as an open access journal article.
 
-**Applications close December 1, 2026, 11:59 pm Toronto time.**
+**This call is now closed.** Applications closed on December 1, 2026, at 11:59 pm Toronto time. Thank you to everyone who applied.
 
 ## The four projects
 
@@ -51,17 +49,6 @@ Each applicant finds their own academic supervisor. Any full-time university fac
 - **Funding:** $10,000 CAD per project, paid in three equal tranches: at contract signing; when your supervisor confirms a working paper is ready to circulate; and when the article is accepted by an open access journal from the list agreed in your contract.
 - **Authorship:** you are lead author. Your supervisor may co-author but is not required to.
 - **Open licence:** the article, and any data or code, must be released under an open licence.
-
-## How to apply
-
-[Apply online](https://cryptpad.fr/form/#/2/form/view/vSOcwx2LFfbz5siUqCrycIXMLh4CKXZgJL8GAY1VDtM/embed/). Everything is typed directly into the form, with no file uploads. Please note that due to CryptPad’s setup, you will not receive an email to confirm your application is received. You will be asked for:
-
-- **Project proposal** (the equivalent of 1 page) setting out your research question(s) and focus; your methods and why they suit the question; how you would meet the 6-month working paper and 12-month publication targets, including one or two open access journals you might submit to; and briefly, how your background prepares you for the work.
-- **Initial bibliography** (the equivalent of 1 page).
-- **CV** (the equivalent of 2 pages maximum) covering your education, relevant research, publications and experience.
-- **Supervisor confirmation:** paste in your supervisor’s email confirming that they support your application. No letter of reference is needed.
-
-The form also asks for your supervisor’s name, email, institution and institutional website biography. Optional questions let you share equity, diversity and inclusion factors you would like considered, including lived experience of migration.
 
 ## Privacy
 

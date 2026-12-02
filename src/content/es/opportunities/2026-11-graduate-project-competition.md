@@ -1,16 +1,14 @@
 ---
-title: "Convocatoria: contratos de investigación de posgrado de 10 000 CAD"
+title: "Convocatoria (cerrada): contratos de investigación de posgrado de 10 000 CAD"
 date: 2026-11-04
 deadline: 2026-12-01
 category: work
 location: Cualquier lugar — en Canadá o en el extranjero
-link: https://cryptpad.fr/form/#/2/form/view/vSOcwx2LFfbz5siUqCrycIXMLh4CKXZgJL8GAY1VDtM/embed/
-link_label: Postularse en línea
-summary: Cuatro premios de 10 000 CAD para investigaciones dirigidas por estudiantes de posgrado sobre tecnología, fronteras y derechos de las personas refugiadas. La convocatoria cierra el 1 de diciembre de 2026 a las 23:59, hora de Toronto.
+summary: Cuatro premios de 10 000 CAD para investigaciones dirigidas por estudiantes de posgrado sobre tecnología, fronteras y derechos de las personas refugiadas. La convocatoria cerró el 1 de diciembre de 2026.
 ---
 La Red de Investigación sobre Justicia Algorítmica para Personas Refugiadas (AJRRN) financia cuatro proyectos de investigación dirigidos por estudiantes de posgrado, uno en cada una de las áreas que se indican a continuación. Cada persona seleccionada recibe 10 000 CAD para llevar a cabo el proyecto y publicar los resultados como artículo en una revista de acceso abierto.
 
-**La convocatoria cierra el 1 de diciembre de 2026 a las 23:59, hora de Toronto.**
+**Esta convocatoria ya está cerrada.** El plazo de postulación terminó el 1 de diciembre de 2026 a las 23:59, hora de Toronto. Gracias a todas las personas que se postularon.
 
 ## Los cuatro proyectos
 
@@ -51,17 +49,6 @@ Cada postulante busca su propia persona supervisora académica. Puede serlo cual
 - **Financiamiento:** 10 000 CAD por proyecto, pagados en tres tramos iguales: al firmar el contrato; cuando su supervisor/a confirme que un documento de trabajo está listo para circular; y cuando una revista de acceso abierto de la lista acordada en su contrato acepte el artículo.
 - **Autoría:** usted es la autora o el autor principal. Su supervisor/a puede ser coautor/a, pero no está obligado/a a serlo.
 - **Licencia abierta:** el artículo, y cualquier dato o código, deben publicarse con una licencia abierta.
-
-## Cómo postularse
-
-[Postularse en línea](https://cryptpad.fr/form/#/2/form/view/vSOcwx2LFfbz5siUqCrycIXMLh4CKXZgJL8GAY1VDtM/embed/). Todo se escribe directamente en el formulario, sin subir archivos. Tenga en cuenta que, por la configuración de CryptPad, no recibirá un correo electrónico que confirme la recepción de su postulación. Se le pedirá:
-
-- **Propuesta de proyecto** (el equivalente a 1 página) que presente sus preguntas de investigación y su enfoque; sus métodos y por qué son adecuados para la pregunta; cómo cumpliría las metas de un documento de trabajo a los 6 meses y de publicación a los 12 meses, incluidas una o dos revistas de acceso abierto a las que podría enviar el artículo; y, brevemente, cómo su trayectoria le prepara para este trabajo.
-- **Bibliografía inicial** (el equivalente a 1 página).
-- **CV** (el equivalente a 2 páginas como máximo) con su formación, investigaciones pertinentes, publicaciones y experiencia.
-- **Confirmación de la persona supervisora:** pegue el correo electrónico de su supervisor/a en el que confirma su apoyo a la postulación. No se requiere carta de recomendación.
-
-El formulario también pide el nombre, el correo electrónico, la institución y la biografía en el sitio web institucional de su supervisor/a. Algunas preguntas opcionales le permiten señalar factores de equidad, diversidad e inclusión que desee que se tengan en cuenta, incluida la experiencia vivida de la migración.
 
 ## Privacidad
 
